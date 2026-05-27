@@ -51,23 +51,6 @@ market-fit-predictor/
 
 ---
 
-### Step 0 — Install & Run TinyLlama via Ollama
-
-```bash
-# Install Ollama (if not already installed)
-# Visit https://ollama.com/download for your OS
-
-# Pull the TinyLlama model
-ollama pull tinyllama
-
-# Start the Ollama server (runs on http://localhost:11434 by default)
-ollama serve
-```
-
-Verify: http://localhost:11434
-
----
-
 ### Step 1 — Train the ML Model
 
 ```bash
